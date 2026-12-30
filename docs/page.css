@@ -39,6 +39,11 @@ h1 img{width:100%}
 .plain,.link{font-size:15px;gap:9px;font-weight:600}
 .fine{margin-top:18px;font-size:13px;color:#bfccdc}
 .fine span{padding:0 4px;color:#ffce7a}
+.watch{min-width:0;scroll-margin-top:42px}
+.youtube{display:flex;width:fit-content;margin:16px auto -6px;align-items:center;justify-content:center;gap:9px;color:#f0e8dc;font-size:15px;line-height:1.2;font-weight:600;min-height:40px;text-shadow:0 1px 5px #030b1d}
+.youtube:hover{color:var(--gold);text-decoration:underline;text-underline-offset:4px}
+.youtube svg:first-child{width:23px;height:17px}
+.youtube svg:last-child{width:16px;height:16px;color:var(--gold)}
 .player{position:relative;background:#070f1a;border:1px solid #c9a466;box-shadow:0 21px 66px #03060ed4,0 0 0 5px #090f1c9e,0 0 0 6px #ecc27e57;isolation:isolate;border-radius:9px;scroll-margin-top:38px}
 video{width:100%;aspect-ratio:16/9;background:#02050c;border-radius:inherit}
 #start:not([hidden]){position:absolute;inset:0;width:100%;height:100%;border-radius:inherit;display:flex;align-items:flex-end;gap:14px;text-align:left;padding:4.4%;background:linear-gradient(to top,#050b19f5 0%,#04091770 22%,transparent 43%)}
@@ -130,7 +135,7 @@ nav{display:none}nav.open{position:absolute;left:0;right:0;top:100%;background:#
 nav a{padding:14px 5%;border-top:1px solid #ffffff17}
 .hero{padding:56px 0 44px;display:flex;flex-direction:column;gap:39px;text-align:center}.pitch p{max-width:54ch}.pitch h1{max-width:530px;margin:18px auto 16px}
 .eyebrow,.actions{justify-content:center}.actions{margin-top:23px;gap:28px}.fine{margin-top:14px;font-size:13px}
-.player{width:min(100%,670px)}.intro:before{background-position:23% 50%}
+.watch{width:min(100%,670px)}.intro:before{background-position:23% 50%}
 .stats div{flex-direction:column-reverse;gap:7px}.stats{padding:21px 0}
 .band{padding:58px 0}.boards{--count:2}.roster{grid-template-columns:1fr;gap:22px}.focus{min-height:auto}#portraits{grid-template-columns:repeat(8,minmax(0,1fr));max-width:none}
 .draws{--count:3}.help{grid-template-columns:1fr;gap:22px}.link{margin-top:15px}

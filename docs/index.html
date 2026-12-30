@@ -50,18 +50,25 @@
         </div>
         <div class="fine">Windows x64 <span>·</span> Automatic updates <span>·</span> No account needed</div>
       </div>
-      <div class="player" id="trailer">
-        <video id="film" controls preload="none" playsinline poster="media/fire.webp" aria-label="Lanternfall gameplay trailer, 35 seconds" aria-describedby="summary">
-          <source src="media/lanternfall.mp4" type="video/mp4">
-          <track label="English" kind="captions" src="media/lanternfall.vtt" srclang="en">
-          <a href="media/lanternfall.mp4">Open the gameplay trailer</a>
-        </video>
-        <button id="start" hidden aria-label="Play the 35-second gameplay trailer">
-          <span class="play"><svg><use href="#play"/></svg></span>
-          <span class="playtext">Watch the trailer</span>
-          <span class="runtime">0:35</span>
-        </button>
-        <p id="summary" class="sr">A red dragon breathes fire. Dice land on the illustrated board. The Warrior, Sorceress and Dragon Rider turn on their pedestals. Three cards flip over before a series of miniature battles. Play on Windows with two to six seats, locally or online.</p>
+      <div class="watch" id="trailer">
+        <div class="player">
+          <video id="film" controls preload="none" playsinline poster="media/fire.webp" aria-label="Lanternfall gameplay trailer, 35 seconds" aria-describedby="summary">
+            <source src="media/lanternfall.mp4" type="video/mp4">
+            <track label="English" kind="captions" src="media/lanternfall.vtt" srclang="en">
+            <a href="media/lanternfall.mp4">Open the gameplay trailer</a>
+          </video>
+          <button id="start" hidden aria-label="Play the 35-second gameplay trailer">
+            <span class="play"><svg><use href="#play"/></svg></span>
+            <span class="playtext">Watch the trailer</span>
+            <span class="runtime">0:35</span>
+          </button>
+          <p id="summary" class="sr">A red dragon breathes fire. Dice land on the illustrated board. The Warrior, Sorceress and Dragon Rider turn on their pedestals. Three cards flip over before a series of miniature battles. Play on Windows with two to six seats, locally or online.</p>
+        </div>
+        <a class="youtube" href="https://www.youtube.com/watch?v=2QDxetDR2pc" target="_blank" rel="noopener noreferrer" aria-label="Watch the Lanternfall trailer on YouTube in a new tab">
+          <svg viewBox="0 0 24 17" aria-hidden="true"><rect width="24" height="17" rx="5" fill="#ff1635" stroke="none"/><path d="M10 4.7v7.6L16.5 8.5Z" fill="white" stroke="none"/></svg>
+          Watch on YouTube
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+        </a>
       </div>
     </div>
     <dl class="wrap stats">
