@@ -15,8 +15,8 @@
 <meta property="og:image:alt" content="A crowned red dragon breathes fire at the Warrior in Lanternfall.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="media/icon.png">
-<link rel="stylesheet" href="page.css">
-<script src="page.js" defer></script>
+<link rel="stylesheet" href="page.css?v=3">
+<script src="page.js?v=3" defer></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="symbols">
@@ -24,7 +24,6 @@
  <symbol id="windows" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="m1 4 9-1.25v8.3H1zM12 2.5 23 1v10.05H12zM1 13h9v8.25L1 20zm11 0h11v10l-11-1.5z"/></symbol>
  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
  <symbol id="zoom" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></symbol>
- <symbol id="play" viewBox="0 0 24 24"><path d="M6 3v18l15-9z" fill="currentColor" stroke="none"/></symbol>
  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
  <symbol id="compass" viewBox="0 0 40 40"><path stroke-width="1.2" d="M20 0 24 14 40 20 24 25 20 40 16 25 0 20 16 14Z"/><path fill="currentColor" stroke="none" d="M20 0V20L16 14 0 20H20L16 25 20 40V20L24 25 40 20H20L24 14Z"/></symbol>
 </svg>
@@ -32,7 +31,7 @@
 <header>
   <div class="wrap top">
     <a class="brand" href="#main"><img src="media/icon.png" width="36" height="36" alt="">Dranak Corps</a>
-    <nav id="nav" aria-label="Main"><a href="#trailer">Trailer</a><a href="#gameplay">Gameplay</a><a href="#heroes">Heroes</a><a href="#cards">Cards</a><a href="#help">FAQ</a></nav>
+    <nav id="nav" aria-label="Main"><a href="#trailer">Trailer</a><a href="#gameplay">Gameplay</a><a href="#heroes">Heroes</a><a href="#cards">Cards</a><a href="#help">FAQ</a><a href="#credits">Credits</a></nav>
     <a class="small-button" href="https://github.com/DranakCorps-bot/lanternfall-releases/releases/latest/download/Lanternfall.exe"><svg><use href="#download"/></svg>Download</a>
     <button id="menu" aria-label="Menu" aria-controls="nav" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></svg></button>
   </div>
@@ -52,16 +51,9 @@
       </div>
       <div class="watch" id="trailer">
         <div class="player">
-          <video id="film" controls preload="none" playsinline poster="media/fire.webp" aria-label="Lanternfall gameplay trailer, 35 seconds" aria-describedby="summary">
-            <source src="media/lanternfall.mp4" type="video/mp4">
-            <track label="English" kind="captions" src="media/lanternfall.vtt" srclang="en">
-            <a href="media/lanternfall.mp4">Open the gameplay trailer</a>
-          </video>
-          <button id="start" hidden aria-label="Play the 35-second gameplay trailer">
-            <span class="play"><svg><use href="#play"/></svg></span>
-            <span class="playtext">Watch the trailer</span>
-            <span class="runtime">0:35</span>
-          </button>
+          <iframe id="film" width="640" height="360" title="Lanternfall official gameplay trailer on YouTube, 35 seconds" aria-describedby="summary"
+            src="https://www.youtube-nocookie.com/embed/2QDxetDR2pc?playsinline=1&amp;rel=0"
+            referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
           <p id="summary" class="sr">A red dragon breathes fire. Dice land on the illustrated board. The Warrior, Sorceress and Dragon Rider turn on their pedestals. Three cards flip over before a series of miniature battles. Play on Windows with two to six seats, locally or online.</p>
         </div>
         <a class="youtube" href="https://www.youtube.com/watch?v=2QDxetDR2pc" target="_blank" rel="noopener noreferrer" aria-label="Watch the Lanternfall trailer on YouTube in a new tab">
@@ -118,7 +110,22 @@
     <details><summary>How do I install Lanternfall?</summary><p>Open <a href="https://github.com/DranakCorps-bot/lanternfall-releases/releases/latest/download/Lanternfall.exe">Lanternfall.exe</a> on Windows x64. The launcher downloads the game on first run and checks for updates whenever you play. You can verify the Dranak Corps signature under Properties → Digital Signatures.</p><p>For a complete copy, <a href="https://github.com/DranakCorps-bot/lanternfall-releases/releases/latest/download/Lanternfall-Windows-x64.zip">download the ZIP</a>, extract it and run Lanternfall.exe next to the Assets folder. Play.md includes controls and first-turn tips.</p></details>
     <details><summary>Can I keep playing offline?</summary><p>Once the game is installed, you can play locally without an internet connection. The launcher keeps the last working version available if it can’t download an update. Your saved games and settings stay on your computer.</p></details>
     <details><summary>How do we resume an online game?</summary><p>The original host opens the saved table and shares the new invite code. Everyone rejoins on the same version, claims their saved seat and selects Ready. Online tables use Microsoft Edge WebView2.</p></details>
+    <details><summary>How does the trailer player work?</summary><p>The embedded player connects to YouTube in privacy-enhanced mode. Press Play to start the video. You can also download the <a href="media/lanternfall-1080p.mp4" download="Lanternfall-Trailer.mp4">1080p trailer</a>. See <a href="https://policies.google.com/privacy">Google’s privacy policy</a> and the <a href="https://www.youtube.com/t/terms">YouTube terms</a>.</p></details>
    </div>
+  </section>
+  <section class="wrap band credits" id="credits" aria-labelledby="credit-title">
+    <div>
+      <div class="kicker">Credits</div>
+      <h2 id="credit-title">The makers of <em>Talisman</em></h2>
+      <a class="link" href="https://github.com/DranakCorps-bot/lanternfall-releases/blob/main/CREDITS.md">Boards and heroes by set <svg><use href="#arrow"/></svg></a>
+    </div>
+    <div>
+      <p><strong>Robert Harris</strong> designed <em>Talisman</em>. Its boards, characters and rules shaped Lanternfall. Games Workshop Limited owns <em>Talisman</em>, and Fantasy Flight Games published the Revised Fourth Edition under license.</p>
+      <p><strong>John Goodenough</strong> and <strong>Rick Priestley</strong> contributed to the revised game design. Goodenough also designed <em>The Reaper</em>, <em>The Dungeon</em>, <em>The Dragon</em>, <em>The Blood Moon</em> and <em>The City</em>.</p>
+      <p><strong>Ralph Horsley</strong> painted the main board, <strong>Tim Arney-O’Neil</strong> the Dungeon, and <strong>Jake Murray</strong> the Dragon and City boards. <strong>Massimiliano Bertolini</strong> and <strong>Jeremy McHugh</strong> illustrated the base game. <strong>Felicia Cano</strong> created character art and figure designs.</p>
+      <p>Michael’s <em>The Twisted Woods</em> inspired the forest trail, its encounters, the Woodsman and Goatman.</p>
+      <p class="independent">Lanternfall is an independent Dranak Corps project. Games Workshop and Fantasy Flight Games have no affiliation with it and do not endorse it.</p>
+    </div>
   </section>
   <section class="end" aria-label="Download">
     <div class="wrap"><h2>Who will claim the Crown?</h2>

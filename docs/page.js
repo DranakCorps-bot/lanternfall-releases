@@ -30,7 +30,7 @@ const cards = [
   ['gold','Pilgrim’s Purse','Take 1 gold. If you had none, also heal 1 missing life.'],
   ['whisper','Uncle John’s Voice','Roll a die. If the result is higher than your Craft, lose 1 life.']
 ];
-const film=$('film'),start=$('start'),menu=$('menu'),nav=$('nav');
+const menu=$('menu'),nav=$('nav');
 function setNav(open) {
   nav.classList.toggle('open',open);
   menu.setAttribute('aria-expanded',String(open));
@@ -38,16 +38,6 @@ function setNav(open) {
 menu.onclick=()=>setNav(!nav.classList.contains('open'));
 document.addEventListener('click',e=>{if(!menu.contains(e.target))setNav(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){setNav(false);menu.focus()}});
-film.controls=false;
-start.hidden=false;
-start.onclick=async()=>{
-  start.hidden=true;
-  film.controls=true;
-  try {await film.play();film.focus({preventScroll:true})}
-  catch { start.hidden=true;film.controls=true }
-};
-film.addEventListener('play',()=>{start.hidden=true;film.controls=true});
-film.addEventListener('ended',()=>{film.controls=false;start.hidden=false;film.currentTime=0});
 function element(tag,cls,txt) {
   const n=document.createElement(tag);
   if(cls)n.className=cls;
@@ -66,7 +56,6 @@ function show(which){
   $('describe').textContent=description;
 }
 function openGroup(list,i){
-  if(!film.paused)film.pause();
   group=list;show(i);viewer.showModal();$('dismiss').focus();
 }
 $('prev').onclick=()=>show(index-1);

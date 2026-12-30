@@ -29,6 +29,12 @@ The Warrior can wield two weapons. The Sorceress can beguile a rival. As the Dra
 <a href="https://dranakcorps-bot.github.io/lanternfall-releases/#cards"><img src="docs/media/stag.webp" alt="The Huntsman’s Rival" width="23%"></a>
 </p>
 
+## Credits
+
+Robert Harris designed *Talisman*. Lanternfall draws on its boards, characters and rules, including the Revised Fourth Edition published by Fantasy Flight Games under license from Games Workshop Limited. John Goodenough and Rick Priestley contributed additional design. Goodenough also designed the five expansions represented here.
+
+[Meet the designers and artists, and see each board and hero by set](CREDITS.md). Lanternfall is an independent Dranak Corps project with no affiliation with or endorsement by Games Workshop or Fantasy Flight Games.
+
 ## Start playing
 
 1. [Download Lanternfall.exe](https://github.com/DranakCorps-bot/lanternfall-releases/releases/latest/download/Lanternfall.exe) and open it. The launcher downloads the game on first run and checks for updates each time you play. You don’t need a GitHub account.
